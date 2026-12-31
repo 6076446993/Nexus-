@@ -1137,8 +1137,8 @@
     {
       "path": "AI-HANDOFF.json",
       "type": ".json",
-      "size": 9312,
-      "sha256": "7990d9cb5ff4854f481b5e931c3ddfc08b5337deff41eecedd61446a865501cf"
+      "size": 10759,
+      "sha256": "7ce427be7b7232f8b486010d9f37666fa0171ad72aed167c3b410daf56569214"
     },
     {
       "path": "CLAUDE.md",
@@ -1155,8 +1155,8 @@
     {
       "path": "DEVLOG.md",
       "type": ".md",
-      "size": 9839,
-      "sha256": "a801e53f0aa5ed49e2d37bd8783296b31f22db4f958f28c0585c5f764da59aba"
+      "size": 10797,
+      "sha256": "7429e8f7f18eafdeb705d08cf97d74f93dd73b69476a321054bde479a30784d3"
     },
     {
       "path": "FIREBASE_SETUP.md",
@@ -1899,14 +1899,14 @@
     {
       "path": "package-lock.json",
       "type": ".json",
-      "size": 158465,
-      "sha256": "cf8c5bd3cbbd4989654d936b394e61047dfafbdfc461c0610cdded500fe4013f"
+      "size": 158030,
+      "sha256": "576d74f3fb4a727ebf6f23715bb4e99ab51f99343c9565a07500417db9c9626f"
     },
     {
       "path": "package.json",
       "type": ".json",
-      "size": 6546,
-      "sha256": "e481320c8d88b206fe47b6122cea2180cea5ddebd9d524853cd8e8ec002f7bf7"
+      "size": 6629,
+      "sha256": "bb5085717f125e08ac47fedf81ca8fcc03180fb1a25e4d7acf81ecafe0048d6c"
     },
     {
       "path": "pipelineEngine.js",

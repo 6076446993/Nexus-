@@ -43,7 +43,7 @@
     "provisioning": "The plugin security view installs and enables the bundled Crucible plugin, invokes its secure configuration action, and fails closed unless the plugin reports learning readiness as green.",
     "verification": "Automated tests cover workspace separation, OIDC signature and claims, short token lifetime, secret scoping, installation, configuration persistence, and final readiness. Hosted exact-tip CI remains required after push."
   },
-  "lastUpdated": "2026-10-03T11:54:15.541234+00:00",
+  "lastUpdated": "2026-12-31T11:51:21.083Z",
   "repairCheckpoint": {
     "task": "fix both of these Live Render/NIM behavior and the broader Crucible/Nexus failures",
     "agent": "Codex",
@@ -127,5 +127,39 @@
     "liveEvidence": "Nexus-operational-verification-evidence.json",
     "behavior": "Fresh direct Dependabot coverage and exact-current-commit live operation evidence are mandatory. Missing, incomplete, stale, failed or skipped evidence produces stable repair fingerprints and nonzero exit. Existing hourly repair task consumes results; safe repairs are retested, permission blocks remain visible. Unit tests do not prove live monitoring or learning.",
     "status": "Local checks and hosted exact-tip gates pending; historical snapshot intentionally reports outstanding failures."
+  },
+  "dependencyRepairCheckpoint20261231": {
+    "originalIncident": {
+      "branch": "main",
+      "commit": "b2167c33636b3bfa06dcc8e4c64fd7f4831f0521",
+      "runId": 52953403369,
+      "jobId": 163948310295
+    },
+    "authorizedScope": [
+      "package.json",
+      "package-lock.json",
+      "AI-HANDOFF.json",
+      "DEVLOG.md",
+      "repository-file-manifest.json"
+    ],
+    "developmentBaseline": "d88c3027c080b8e6cc87432d037d943c2974a0ee",
+    "advisories": [
+      "GHSA-2xrw-5p2q-h55j",
+      "GHSA-rfgr-cjwv-66j6"
+    ],
+    "changes": {
+      "electronUpdaterOverrides": {
+        "js-yaml": "4.3.3",
+        "semver": "7.8.6"
+      }
+    },
+    "earlierCandidateProof": "Production dependency audit 3 to 0 vulnerabilities twice on exact Development and main lockfile candidates; six installed dependency assertions passed twice.",
+    "status": "Development-only scoped repair; required local and exact-tip hosted gates and separate independent review remain mandatory. Reopen and correct any failed repair verification; verify within 24 hours from application. Main remains unchanged and divergence requires protected reconciliation.",
+    "remaining": [
+      "Full source tests, release, architecture and inventory gates",
+      "Exact-tip hosted verification",
+      "Independent review and protected branch reconciliation/promotion",
+      "Production security recheck; full development-only advisory inventory remains open"
+    ]
   }
 }

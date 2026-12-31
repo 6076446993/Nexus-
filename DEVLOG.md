@@ -100,3 +100,19 @@ major-compatible lockfile overrides for brace-expansion 1.1.21, 2.1.7 and
 rollback regressions for every affected major. The separate high-severity
 http-cache-semantics alert remains open because its advisory publishes no
 patched version; it was not hidden with a downgrade or dismissal.
+
+## Scoped production dependency repair — 2026-12-31
+
+Main security gate run 52953403369 (job 163948310295) detected three
+production dependency advisories including nested js-yaml and semver under
+electron-updater. Owner authorized development-only package and required
+governance/inventory changes. Override only these two dependencies to
+js-yaml 4.3.3 and semver 7.8.6; preserve existing overrides and all source
+ownership. Earlier exact-lock candidates reduced production audit findings
+from three to zero twice, and passed six installed-dependency assertions
+twice. This is not a claim that the complete development audit is clear.
+The native Development-branch baseline is d88c3027; main b2167c33 remains
+unchanged and diverged. Local and exact-tip hosted regression verification
+must complete within 24 hours of application; failed verification reopens
+this incident for corrected repair. Independent review and protected
+promotion remain separate.
